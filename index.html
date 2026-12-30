@@ -132,12 +132,29 @@
         @media print {
             body {
                 background: white;
+                font-size: 10.5pt;
+            }
+
+            header {
+                margin-bottom: 14px;
+            }
+
+            section {
+                margin-bottom: 12px;
+            }
+
+            .job {
+                margin-bottom: 10px;
+            }
+
+            .job li {
+                margin-bottom: 2px;
             }
 
             .page {
                 width: 100%;
                 margin: 0;
-                padding: 15mm 20mm;
+                padding: 12mm 18mm;
                 box-shadow: none;
                 min-height: auto;
             }
@@ -162,7 +179,7 @@
     <div class="page">
         <header>
             <h1>Guilherme Diniz Lau</h1>
-            <div class="title">Software Developer</div>
+            <div class="title">Software Engineer</div>
             <div class="contact">
                 <a href="mailto:guilhermedinizlau@gmail.com">guilhermedinizlau@gmail.com</a> ·
                 +55 22 997602954 · Bom Jesus do Itabapoana, RJ, Brasil<br>
@@ -174,9 +191,9 @@
         <section class="summary">
             <h2>Summary</h2>
             <p>
-                Full-Stack Software Developer with 3 years of experience building scalable web applications and payment
-                systems. Specialized in JavaScript, Vue.js, and Spring Boot. Experience in the fintech domain with
-                payment gateway integrations, KYC platforms, and transaction security systems.
+                Full-Stack Software Engineer with 4+ years of experience building scalable web applications and payment
+                systems. Specialized in Java, Spring Boot, and Vue.js. Deep fintech experience with PIX and payment
+                provider integrations, reconciliation, KYC platforms, and transaction security.
             </p>
         </section>
 
@@ -187,7 +204,7 @@
                 <li><strong>Frontend:</strong> Vue.js, Nuxt.js, Tailwind CSS, SASS/SCSS</li>
                 <li><strong>Backend & Servers:</strong> Spring Boot, JBoss (Wildfly), RESTful APIs</li>
                 <li><strong>Databases:</strong> PostgreSQL, MySQL, SQL Server</li>
-                <li><strong>Tools & Platforms:</strong> Git, Docker, AWS (S3), Firebase</li>
+                <li><strong>Tools & Platforms:</strong> Git, Docker, AWS (S3), Firebase, n8n</li>
             </ul>
         </section>
 
@@ -196,21 +213,41 @@
 
             <div class="job">
                 <div class="job-header">
+                    <span class="company">RedFox Pay</span>
+                    <span class="location">Remote</span>
+                </div>
+                <div class="job-title-row">
+                    <span class="job-title">Software Engineer</span>
+                    <span class="job-period">May 2026 – Present</span>
+                </div>
+                <ul>
+                    <li>Integrated multiple payment providers end to end, including PIX in/out, boletos, refund and
+                        infraction webhooks, and account onboarding flows.</li>
+                    <li>Designed and built automatic PIX reconciliation and pending-transaction jobs that process provider
+                        statements incrementally and settle payments reliably.</li>
+                    <li>Improved PIX performance with async processing, chunked multi-payments and an invalid-key cache,
+                        and shipped recurring billing, cashback, sub-accounts and collaborator management.</li>
+                    <li>Built monitoring for PIX flows, provider fee reports and internal developer tooling while keeping
+                        the platform secure and maintainable.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
                     <span class="company">SuitPay</span>
                     <span class="location">Remote</span>
                 </div>
                 <div class="job-title-row">
-                    <span class="job-title">Full-Stack Software Developer</span>
-                    <span class="job-period">Sep 2023 – Present</span>
+                    <span class="job-title">Software Developer</span>
+                    <span class="job-period">Aug 2023 – May 2026</span>
                 </div>
                 <ul>
-                    <li>Developed and launched "SuitJourney", a user gamification system, successfully engaging over
-                        4,000 users at launch to increase platform interaction and user retention.</li>
-                    <li>Architected and implemented critical backend integrations with third-party payment gateways and
-                        KYC platforms, automating user verification and enhancing transaction security.</li>
-                    <li>Managed the complete lifecycle of a card terminal payment system, proactively troubleshooting
-                        production issues and implementing fixes to ensure high availability and reliability in
-                        financial transactions.</li>
+                    <li>Designed and implemented BaaS, KYC and payment gateway integrations, expanding account creation
+                        options and automating secure user transactions and verification.</li>
+                    <li>Helped plan, build and launch a new raffle platform in record time, boosting customer
+                        acquisition and company revenue.</li>
+                    <li>Built a CRM integration that let independent agents operate autonomously via WhatsApp.</li>
+                    <li>Developed "SuitJourney", a gamification system that engaged over 4,000 active users at launch.</li>
                 </ul>
             </div>
 
