@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme Diniz Lau - Currículo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            font-size: 11pt;
+            line-height: 1.3;
+            background: #f5f5f5;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm 25mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28pt;
+            font-weight: 400;
+            letter-spacing: 3px;
+            font-variant: small-caps;
+            margin-bottom: 2px;
+        }
+
+        .title {
+            font-size: 11pt;
+            margin-bottom: 8px;
+        }
+
+        .contact {
+            font-size: 10pt;
+        }
+
+        .contact a {
+            color: #1a5f9e;
+            text-decoration: none;
+        }
+
+        section {
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 12pt;
+            font-weight: 400;
+            font-variant: small-caps;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 2px;
+            margin-bottom: 8px;
+        }
+
+        .summary p {
+            text-align: justify;
+        }
+
+        .skills ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+
+        .skills li {
+            margin-bottom: 2px;
+        }
+
+        .job {
+            margin-bottom: 14px;
+        }
+
+        .job-header,
+        .job-title-row,
+        .edu-header,
+        .edu-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .company,
+        .institution {
+            font-weight: 700;
+        }
+
+        .location {
+            font-style: italic;
+        }
+
+        .job-title {
+            font-weight: 600;
+        }
+
+        .job-period,
+        .edu-period,
+        .graduation {
+            font-style: italic;
+        }
+
+        .job ul {
+            list-style: disc;
+            margin-left: 20px;
+            margin-top: 4px;
+        }
+
+        .job li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+
+        .education-item {
+            margin-bottom: 8px;
+        }
+
+        .lang-switch {
+            margin-top: 6px;
+            font-size: 9pt;
+        }
+
+        .lang-switch a {
+            color: #1a5f9e;
+            text-decoration: none;
+        }
+
+        @media print {
+            body {
+                background: white;
+                font-size: 10.5pt;
+            }
+
+            header {
+                margin-bottom: 14px;
+            }
+
+            section {
+                margin-bottom: 12px;
+            }
+
+            .job {
+                margin-bottom: 10px;
+            }
+
+            .job li {
+                margin-bottom: 2px;
+            }
+
+            .lang-switch {
+                display: none;
+            }
+
+            .page {
+                width: 100%;
+                margin: 0;
+                padding: 12mm 18mm;
+                box-shadow: none;
+                min-height: auto;
+            }
+
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+
+        @media screen and (max-width: 800px) {
+            .page {
+                width: 100%;
+                padding: 15mm;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header>
+            <h1>Guilherme Diniz Lau</h1>
+            <div class="title">Engenheiro de Software</div>
+            <div class="contact">
+                <a href="mailto:guilhermedinizlau@gmail.com">guilhermedinizlau@gmail.com</a> ·
+                +55 22 997602954 · Bom Jesus do Itabapoana, RJ, Brasil<br>
+                <a href="https://linkedin.com/in/guilhermedinizl" target="_blank">linkedin.com/in/guilhermedinizl</a> ·
+                <a href="https://github.com/guilhermediniz1" target="_blank">github.com/guilhermediniz1</a>
+            </div>
+            <div class="lang-switch">
+                <a href="index.html">English version</a>
+            </div>
+        </header>
+
+        <section class="summary">
+            <h2>Resumo</h2>
+            <p>
+                Engenheiro de Software Full-Stack com mais de 4 anos de experiência no desenvolvimento de aplicações web
+                escaláveis e sistemas de pagamento. Especializado em Java, Spring Boot e Vue.js. Sólida experiência em
+                fintech com PIX e integrações com provedores de pagamento, conciliação, plataformas de KYC e segurança
+                de transações.
+            </p>
+        </section>
+
+        <section class="skills">
+            <h2>Habilidades</h2>
+            <ul>
+                <li><strong>Linguagens:</strong> JavaScript (ES6+), Java, SQL, PHP</li>
+                <li><strong>Frontend:</strong> Vue.js, Nuxt.js, Tailwind CSS, SASS/SCSS</li>
+                <li><strong>Backend e Servidores:</strong> Spring Boot, JBoss (Wildfly), RESTful APIs</li>
+                <li><strong>Bancos de Dados:</strong> PostgreSQL, MySQL, SQL Server</li>
+                <li><strong>Ferramentas e Plataformas:</strong> Git, Docker, AWS (S3), Firebase, n8n</li>
+            </ul>
+        </section>
+
+        <section class="experience">
+            <h2>Experiência</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">RedFox Pay</span>
+                    <span class="location">Remoto</span>
+                </div>
+                <div class="job-title-row">
+                    <span class="job-title">Engenheiro de Software</span>
+                    <span class="job-period">mai 2026 – Atual</span>
+                </div>
+                <ul>
+                    <li>Integrei múltiplos provedores de pagamento de ponta a ponta, incluindo PIX in/out, boletos,
+                        webhooks de estorno e de infração e fluxos de onboarding de contas.</li>
+                    <li>Projetei e desenvolvi a conciliação automática de PIX e jobs de transações pendentes que
+                        processam os extratos dos provedores de forma incremental e liquidam os pagamentos com
+                        confiabilidade.</li>
+                    <li>Melhorei o desempenho do PIX com processamento assíncrono, multipagamentos em lotes e cache de
+                        chaves inválidas, e entreguei cobrança recorrente, cashback, subcontas e gestão de
+                        colaboradores.</li>
+                    <li>Implementei monitoramento dos fluxos de PIX, relatórios de taxas dos provedores e ferramentas
+                        internas para desenvolvedores, mantendo a plataforma segura e de fácil manutenção.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">SuitPay</span>
+                    <span class="location">Remoto</span>
+                </div>
+                <div class="job-title-row">
+                    <span class="job-title">Desenvolvedor de Software</span>
+                    <span class="job-period">ago 2023 – mai 2026</span>
+                </div>
+                <ul>
+                    <li>Projetei e implementei integrações de BaaS, KYC e gateways de pagamento, ampliando as opções de
+                        criação de contas e automatizando transações e a verificação segura de usuários.</li>
+                    <li>Ajudei a planejar, construir e lançar uma nova plataforma de sorteios em tempo recorde,
+                        aumentando a aquisição de clientes e a receita da empresa.</li>
+                    <li>Desenvolvi uma integração com CRM que permitiu que agentes independentes operassem de forma
+                        autônoma via WhatsApp.</li>
+                    <li>Desenvolvi o "SuitJourney", um sistema de gamificação que engajou mais de 4.000 usuários ativos
+                        no lançamento.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">Evolker</span>
+                    <span class="location">Remoto</span>
+                </div>
+                <div class="job-title-row">
+                    <span class="job-title">Desenvolvedor de Software Full-Stack</span>
+                    <span class="job-period">abr 2022 – mar 2023</span>
+                </div>
+                <ul>
+                    <li>Automatizei o processo interno de venda de produtos da empresa ao integrar uma solução
+                        personalizada ao WooCommerce, eliminando 100% dos erros de lançamento manual de pedidos e
+                        reduzindo o tempo de processamento.</li>
+                    <li>Desenvolvi do zero um tema WordPress responsivo e de alto desempenho usando PHP e Tailwind
+                        CSS, o que resultou em melhoria significativa na velocidade de carregamento das páginas e na
+                        experiência do usuário.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="education">
+            <h2>Formação</h2>
+
+            <div class="education-item">
+                <div class="edu-header">
+                    <span class="institution">Universidade Federal do Espírito Santo (UFES)</span>
+                    <span class="edu-location">Alegre, Brasil</span>
+                </div>
+                <div class="edu-details">
+                    <span class="degree">Bacharelado em Sistemas de Informação</span>
+                    <span class="edu-period">2021 – 2026</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
